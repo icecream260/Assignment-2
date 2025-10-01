@@ -1,0 +1,146 @@
+body {
+    background-image: url("horseoo.jpg");
+    background-size:cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+H1 {
+    font-family: Scriledgeface;
+    font-size: 80px;
+    text-align: center;
+    font-weight:100;
+    margin-bottom: -20px;
+}
+
+
+.header-title {
+    color: rgb(52, 98, 33);
+}
+
+H4 {
+    text-align: center;
+}
+
+@font-face {
+    font-family: Scriledgeface;
+    src: url(Scriledgeface.otf);
+}
+
+@font-face {
+    font-family: Delius;
+    src: url(Delius.ttf);
+}
+
+.nav {
+    background-color: rgb(30, 123, 55); 
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+.nav li {
+    display: inline-block;
+    font-size: 20px;
+    padding: 10px;
+    font-family: Delius;
+}
+
+a.one:link {color:white}
+a.one:visited {color: rgb(189, 153, 33);}
+a.one:hover {font-size: 120%;}
+
+.container {
+  position: relative;
+  text-align: center;
+  color: white;
+}
+
+.centered {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 2;
+}
+
+.centered h2 {
+  font-size: clamp(2rem, 5vw, 10rem);
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+  margin: 0; 
+  font-family: Scriledgeface;
+  font-weight:100;
+}
+
+.container img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 20px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  padding: 0 4px;
+}
+
+/* Create four equal columns that sits next to each other */
+.column {
+  flex: 25%;
+  max-width: 25%;
+  padding: 0 4px;
+}
+
+.column img {
+  margin-top: 8px;
+  height: auto;
+  display: block;
+  width: 100%;
+}
+
+/* Responsive layout - makes a two column-layout instead of four columns */
+@media screen and (max-width: 800px) {
+  .column {
+    flex: 50%;
+    max-width: 50%;
+  }
+}
+
+/* Responsive layout - makes the two columns stack on top of each other instead of next to each other */
+@media screen and (max-width: 600px) {
+  .column {
+    flex: 100%;
+    max-width: 100%;
+  }
+}
+
+.image-wrapper {
+  overflow: hidden; /* This crops the image and hides the zoomed part */
+  margin-top: 8px; 
+}
+
+/* Adds a smooth transition for the hover effect */
+.image-wrapper img {
+  transition: transform 0.3s ease-in-out;
+  display: block; /* Removes extra space below images */
+}
+
+/* The hover effect itself */
+.image-wrapper:hover img {
+  transform: scale(1.1);
+}
+
+.footer {
+    background-color: peachpuff; 
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: space-evenly;
+    border: 2px;
+}

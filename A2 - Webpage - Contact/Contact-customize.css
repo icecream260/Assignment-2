@@ -1,0 +1,266 @@
+body {
+    background-image: url("horseoo.jpg");
+    background-size:cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+H1 {
+    font-family: Scriledgeface;
+    font-size: 80px;
+    text-align: center;
+    font-weight:100;
+    margin-bottom: -20px;
+}
+
+H2 {
+    font-size: 50px;
+    font-family: Delius;
+    margin-top: 10px;
+}
+
+H3 {
+    font-family: Delius;
+    font-size: 20px;
+    margin-bottom: -5px;
+}
+
+.header-title{
+    color: rgb(52, 98, 33);
+}
+
+.or-content {
+  margin-left: 21px;
+}
+
+.container {
+  position: relative;
+  text-align: center;
+  color: white;
+}
+
+.centered {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 2;
+}
+
+.centered h2 {
+  font-size: clamp(2rem, 5vw, 10rem);
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+  margin: 0;
+  font-family: Scriledgeface;
+  font-weight:100;
+}
+
+.container img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 20px;
+}
+
+H4 {
+    text-align: center;
+}
+
+@font-face {
+    font-family: Scriledgeface;
+    src: url(Scriledgeface.otf);
+}
+
+@font-face {
+    font-family: Delius;
+    src: url(Delius.ttf);
+}
+
+.nav {
+    background-color: rgb(30, 123, 55); 
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+.nav li {
+    display: inline-block;
+    font-size: 20px;
+    padding: 10px;
+    font-family: Delius;
+}
+
+a.one:link {color:rgb(255, 255, 255)}
+a.one:visited {color: rgb(189, 153, 33);}
+a.one:hover {font-size: 120%;}
+
+.responsive-iframe {
+  order: 2;
+  display: block;
+  max-width: 700px;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+}
+
+.text-content { 
+    order: 1;
+    max-width: 400px;
+    align-self: flex-start;
+}
+
+.social-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  text-decoration: none;
+  margin-right: 15px;
+  color: white;
+  font-size: 20px;
+}
+
+.social-icon.facebook {
+  background-color: #3b5998;
+}
+
+.social-icon.instagram {
+  background-color: #E1306C;
+}
+
+.social-icon.tiktok {
+  background-color: #000000;
+}
+
+.social-icon.facebook:hover {
+  background-color: #4c69b8;
+}
+
+.social-icon.instagram:hover {
+  background-color: #a71850;
+}
+
+.social-icon.tiktok:hover {
+  background-color: #333333;
+}
+
+.contact-section {
+  display: flex; 
+  flex-wrap: wrap; 
+  justify-content: space-around;
+  padding: 20px;
+  padding-top: 0px;
+  background-color:rgb(251, 228, 181);
+}
+
+.contact-info {
+  flex: 1;
+  min-width: 300px;
+  padding: 20px;
+  color: black;
+}
+
+.contact-form label {
+  display: block;
+  margin-bottom: 5px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.contact-form button {
+  background-color: #4CAF50;
+  color: white;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.map-container {
+  flex: 1; 
+  min-width: 300px;
+  padding: 20px;
+  align-self: center;
+}
+
+.map-container iframe {
+  width: 100%;
+  height: 450px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .contact-section {
+    flex-direction: column;
+    align-items: center;
+  }
+  .contact-info, .map-container {
+    width: 90%; 
+    margin-bottom: 20px;
+  }
+}
+
+.faq-title {
+  color: #333; 
+  font-size: 50px; 
+  text-align: left; 
+  margin-top: 50px; 
+  margin-bottom: 30px;
+  font-family: Scriledgeface;
+  font-weight:100;
+}
+
+.faq-question {
+  list-style: none;
+  cursor: pointer;
+  position: relative;
+  
+  border: 1px solid #ccc; 
+  padding: 15px 15px 15px 40px;
+  border-radius: 5px;
+  background-color: rgba(255, 255, 255, 0.332);
+  font-family: Delius;
+  font-weight: Bold;
+  
+}
+
+/* Create the custom plus icon */
+.faq-question::before {
+  content: "+";
+  position: absolute;
+  left: 15px;
+  top: 50%; 
+  transform: translateY(-50%);
+  font-size: 1.2em;
+  font-weight: bold;
+}
+
+/* Create the custom minus icon when the <details> is open */
+.faq-item[open] > .faq-question::before {
+  content: "-";
+}
+
+/* Adjust the style for the answer section */
+.faq-answer {
+  padding: 15px;
+  font-family: Delius;
+}
+
+.footer {
+    background-color: peachpuff; 
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: space-evenly;
+    border: 2px;
+    margin-top: -20px;
+}
